@@ -1,4 +1,4 @@
-import { I18nService } from 'nestjs-i18n/dist/services/i18n.service';
+import { I18nService } from 'nestjs-i18n';
 
 export async function t(
   i18nService: I18nService,

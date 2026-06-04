@@ -12,7 +12,7 @@ export class AuthService {
     private usersService: UsersService,
     private jwtService: JwtService,
     private readonly i18nService: I18nService,
-  ) {}
+  ) { }
 
   async signIn(
     email: string,

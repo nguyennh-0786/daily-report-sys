@@ -10,8 +10,8 @@ async function bootstrap() {
   const port = Number(configService.get('DEFAULT_PORT')) || 3000;
 
   const config = new DocumentBuilder()
-    .setTitle('Nodejs TUT Api')
-    .setDescription('API documentation for Nodejs TUT project')
+    .setTitle('Daily Report System API')
+    .setDescription('API documentation for Daily Report System')
     .setVersion('1.0')
     .addBearerAuth(
       {
